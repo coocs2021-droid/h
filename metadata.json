@@ -1,0 +1,6 @@
+{
+  "name": "VERTEX",
+  "description": "متجر فيرتكس المتميز لإكسسوارات الهواتف، السيارات، الإضاءات المكتبية، والمنتجات الترند الأكثر طلباً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
